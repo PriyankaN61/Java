@@ -1,0 +1,77 @@
+package com.myfirstproject;
+
+import java.util.Scanner;
+
+public class Condition3 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		//Enter the marks of all 5 subjects
+		System.out.println("Enter the marks of subject 1");
+		int marks1 = sc.nextInt();
+		
+		System.out.println("Enter the marks of subject 2");
+		int marks2 = sc.nextInt();
+		
+		System.out.println("Enter the marks of subject 3");
+		int marks3 = sc.nextInt();
+		
+		System.out.println("Enter the marks of subject 4");
+		int marks4 = sc.nextInt();
+		
+		System.out.println("Enter the marks of subject 5");
+		int marks5 = sc.nextInt();
+		
+		int total = marks1+marks2+marks3+marks4+marks5;
+		//integer total is use to calculate all the marks by adding them
+		double percentage = total/5.0;
+		// double is use as the data type to calculate percentage and divide it
+		
+		int grade;
+		//using nested if else to check the certain conditions
+		if (percentage >= 90)
+			grade = 1;
+		else if (percentage >= 80)
+			grade = 2;
+		else if (percentage >= 70)
+			grade = 3;
+		else if (percentage >= 60)
+			grade = 4;
+		else if (percentage >= 40)
+			grade = 5;
+		else
+			grade = 2;
+		
+		System.out.println("Total marks:"+ total);
+		System.out.println("Percentage:"+ percentage +"%");
+		//using switch case to divide them into different class
+		switch(grade) {
+		
+		case 1:
+			System.out.println("Grade A+");
+			break;
+			
+		case 2:
+			System.out.println("Grade A");
+			break;
+			
+		case 3:
+			System.out.println("Grade B");
+			break;
+			
+		case 4:
+			System.out.println("Grade C");
+			break;
+			
+		case 5:
+			System.out.println("Grade D");
+			break;
+			
+		case 6:
+			System.out.println("Fail");
+			break;
+		}
+		sc.close();
+	}
+
+}
