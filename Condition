@@ -1,0 +1,25 @@
+package com.myfirstproject;
+
+import java.util.Scanner;
+
+public class Condition {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		// system.in is used to take input 
+		System.out.println("Enter the number:");
+		int num = sc.nextInt();
+		// sc.nextInt() is used to accept integer
+		if (num%2==0) {
+			// conditional statement that calculate the values to check the conditions is true or false
+			int square = num*num;
+			System.out.println("the suare of even number:"+ square);
+		}
+		else {
+			System.out.println("Number is odd");
+		}
+		sc.close();
+		//close the scanner after taking the output
+	}
+
+}
