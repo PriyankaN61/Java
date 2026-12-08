@@ -1,0 +1,27 @@
+package com.myfirstproject;
+
+import java.util.Scanner;
+
+public class Condition2{
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		// system.in is used to take input 
+		System.out.println("Enter the number:");
+		int num = sc.nextInt();
+		if (num>0) {
+			// conditional statement that calculate the values to check the conditions is true or false
+			System.out.println("Number is Positive");
+		}
+		else if (num<0){
+			//check if the number is lower than 0
+			System.out.println("Number is negative");
+		}
+		else {
+			System.out.println("number is Neutral");
+		}
+		sc.close();
+		//close the scanner after taking the output
+	}
+
+}
