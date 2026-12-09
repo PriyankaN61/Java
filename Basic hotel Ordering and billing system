@@ -1,0 +1,190 @@
+import java.util.Scanner;
+
+class Hotel
+{
+    public static void main(String args[])
+    {
+        Scanner sc = new Scanner(System.in);
+        int choice, item;
+        double bill = 0;
+        String items = "";
+        do
+        {
+            System.out.println("WELCOME TO Chinese Dhaba");
+            System.out.println("1. starter");
+            System.out.println("2. main course");
+            System.out.println("3. desserts");
+            System.out.println("4. drinks");
+            System.out.println("5. exit");
+            System.out.print("Enter your choice: ");
+            choice = sc.nextInt();
+            switch(choice)
+            {
+                case 1:
+                    System.out.println("STARTER MENU");
+                    System.out.println("1. Veg Manchurian - Rs.120");
+                    System.out.println("2. Paneer Tikka - Rs.180");
+                    System.out.println("3. French Fries - Rs.100");
+                    System.out.println("4. Chicken Chilly - Rs.150");
+                    System.out.println("5. Chicken Tandoori - Rs.200");
+
+                    System.out.print("Choose your item: ");
+                    item = sc.nextInt();
+
+                    if(item == 1)
+                    {
+                        bill += 120;
+                        items += "Veg Manchurian      Rs.120\n";
+                    }
+                    else if(item == 2)
+                    {
+                        bill += 180;
+                        items += "Paneer Tikka         Rs.180\n";
+                    }
+                    else if(item == 3)
+                    {
+                        bill += 100;
+                        items += "French Fries         Rs.100\n";
+                    }
+                      else if(item == 4)
+                    {
+                        bill += 150;
+                        items += "Chicken Chilly         Rs.150\n";
+                    }
+                        else if(item == 5)
+                    {
+                        bill += 200;
+                        items += "Chicken Tandoori         Rs.200\n";
+                    }
+                    else
+                        System.out.println("Invalid item!");
+                    break;
+                case 2:
+                    System.out.println("MAIN COURSE MENU");
+                    System.out.println("1. Veg Biryani - Rs.180");
+                    System.out.println("2. Paneer Butter Masala - Rs.220");
+                    System.out.println("3. Dal Rice - Rs.150");
+                    System.out.println("4. Chicken curry - Rs.250");
+                    System.out.println("5. Chicken Biryani - Rs.350");
+                    System.out.print("Choose your item: ");
+                    item = sc.nextInt();
+
+                    if(item == 1)
+                    {
+                        bill += 180;
+                        items += "Veg Biryani          Rs.180\n";
+                    }
+                    else if(item == 2)
+                    {
+                        bill += 220;
+                        items += "Paneer Butter Masala Rs.220\n";
+                    }
+                    else if(item == 3)
+                    {
+                        bill += 150;
+                        items += "Dal Rice             Rs.150\n";
+                    }
+                     else if(item == 4)
+                    {
+                        bill += 250;
+                        items += "Chicken curry        Rs.250\n";
+                    }
+                       else if(item == 5)
+                    {
+                        bill += 350;
+                        items += "Chicken Biryani      Rs.350\n";
+                    }
+                    else
+                        System.out.println("Invalid item!");
+
+                    break;
+
+                case 3:
+                    System.out.println("DESSERT MENU");
+                    System.out.println("1. Ice Cream - Rs.80");
+                    System.out.println("2. Gulab Jamun - Rs.60");
+                    System.out.println("3. Brownie - Rs.120");
+                    System.out.print("Choose your item: ");
+                    item = sc.nextInt();
+                    if(item == 1)
+                    {
+                        bill += 80;
+                        items += "Ice Cream            Rs.80\n";
+                    }
+                    else if(item == 2)
+                    {
+                        bill += 60;
+                        items += "Gulab Jamun          Rs.60\n";
+                    }
+                    else if(item == 3)
+                    {
+                        bill += 120;
+                        items += "Brownie              Rs.120\n";
+                    }
+                    else
+                        System.out.println("Invalid item!");
+                    break;
+                case 4:
+                    System.out.println("DRINKS MENU");
+                    System.out.println("1. Cold Drink - Rs.50");
+                    System.out.println("2. Coffee - Rs.70");
+                    System.out.println("3. Juice - Rs.90");
+                    System.out.println("4. Jin - Rs.120");
+                    System.out.println("5. Rum - Rs.150");
+                    System.out.println("6. Whisky - Rs.350");
+                    System.out.println("7. Vodka - Rs.500");
+                    System.out.print("Choose your item: ");
+                    item = sc.nextInt();
+                    if(item == 1)
+                    {
+                        bill += 50;
+                        items += "Cold Drink           Rs.50\n";
+                    }
+                    else if(item == 2)
+                    {
+                        bill += 70;
+                        items += "Coffee               Rs.70\n";
+                    }
+                    else if(item == 3)
+                    {
+                        bill += 90;
+                        items += "Juice                Rs.90\n";
+                    }
+                      else if(item == 4)
+                    {
+                        bill += 120;
+                        items += "Jin               Rs.120\n";
+                    }
+                        else if(item == 5)
+                    {
+                        bill += 150;
+                        items += "Rum              Rs.150\n";
+                    }
+                          else if(item == 6)
+                    {
+                        bill += 350;
+                            items += "Whisky               Rs.350\n";
+                    }
+                            else if(item == 7)
+                    {
+                        bill += 500;
+                        items += "Vodka               Rs.500\n";
+                    }
+                    else
+                        System.out.println("Invalid item!");
+
+                    break;
+                case 5:
+                    System.out.println("Thank you for visiting....");
+                    break;
+                default:
+                    System.out.println("Invalid choice");
+            }
+        } while(choice != 5);
+        System.out.println(" FINAL BILL ");
+        System.out.println("Item Name             Amount");
+        System.out.print(items);
+        System.out.println("Total Bill = Rs." + bill);
+        sc.close();
+    }
+}
